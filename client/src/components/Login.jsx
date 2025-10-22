@@ -52,7 +52,8 @@ useEffect(()=>{
       if (data.success) {
         document.cookie = `token=${data.token}; path=/; max-age=7200` // 2 hours
         document.cookie = `isAuthenticated=true; path=/; max-age=7200`
-        
+        document.cookie = `user=${JSON.stringify(data.user)}; path=/; max-age=7200`
+
         setSuccess('Login successful!')
         setFormData({
           email: '',

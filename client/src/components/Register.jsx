@@ -53,9 +53,10 @@ useEffect(()=>{
 
       if (data.success) {
         // Store token in cookie
-        document.cookie = `token=${data.token}; path=/; max-age=7200` // 2 hours
+        document.cookie = `token=${data.token}; path=/; max-age=7200` 
         document.cookie = `user=${JSON.stringify(data.user)}; path=/; max-age=7200`
-        
+        document.cookie = `isAuthenticated=true; path=/; max-age=7200`
+
         setSuccess('Registration successful!')
         // Clear form
         setFormData({
@@ -163,3 +164,4 @@ useEffect(()=>{
 }
 
 export default Register
+
