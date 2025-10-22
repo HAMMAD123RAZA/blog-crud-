@@ -7,9 +7,9 @@ import { getCurrentUser } from '../../utils/cookie';
 const NavbarData = {
   menu: [
     { title: "Home", href: '/' },
-    { title: "About", href: '/About' },
+    { title: "About", href: '/' },
     { title: "Blog", href: '/blogs' },
-    { title: "Updates", href: '/Updates' }
+    { title: "Updates", href: '/' }
   ]
 };
 
